@@ -1,0 +1,7 @@
+# 저장소에는 LF 로 넣고, 작업 폴더의 줄 끝은 각자 설정을 따른다.
+* text=auto
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary

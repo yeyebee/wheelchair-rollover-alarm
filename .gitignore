@@ -1,0 +1,28 @@
+# 빌드 산출물 (Arduino IDE / arduino-cli)
+build/
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+
+# 편집기 · OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 비밀 (현재 이 저장소에는 없음)
+secrets.h
+.env
+*.pem
+*.key
+
+# 로컬 전용
+.claude/
+local/
+
+# 전달용 사본: wheelchair_fw 에서 주석만 뺀 복제본과 그 압축 파일
+export/
+*.zip
