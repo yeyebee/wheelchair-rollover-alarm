@@ -6,6 +6,8 @@ Arduino Nano와 MPU6050으로 만든 휠체어 부착형 전도 경보 단말기
 
 [작동 영상](https://youtu.be/-nW2Quo8z0o) (1분 34초) · [개발 영상](https://youtu.be/sdBwM7w_iKw) (3분 42초)
 
+![휠체어 프레임에 붙인 전도 경보 단말기. 야간등이 흰색으로 켜져 있다](docs/photo-installed.jpg)
+
 [![동작 카드의 시뮬레이터](docs/card-sim.png)](docs/card.html)
 
 | 기능 | 동작 |
@@ -17,6 +19,10 @@ Arduino Nano와 MPU6050으로 만든 휠체어 부착형 전도 경보 단말기
 | 영점 보정 | 버튼 10초 → 삐 3회 → 지금 자세가 0°. 단말기를 어느 방향으로 붙여도 된다 |
 
 경보는 야간등보다 우선한다. 경보 시나리오 전체와 LED 신호는 [펌웨어 설명](wheelchair_fw/README.md)에 있다.
+
+![시제품의 동작 여섯 장면](docs/photo-states.jpg)
+
+*작동 영상에서 뽑은 장면. ① 버튼으로 낸 SOS 경보 ② 같은 경보가 켜진 등받이 뒤 LED 바 ③ 휠체어를 옆으로 눕혔을 때의 전복 경보 ④ 버튼을 누르고 있는 동안의 파랑 진행 표시 ⑤ 단말기 윗면을 손으로 가리자 켜진 야간등 ⑥ 등받이 뒤 LED 바의 야간등*
 
 ## 배선
 
@@ -50,6 +56,7 @@ mpu6050_test/         센서만 연결해 확인하는 테스트 스케치
 docs/blog-post.md     제작 기록
 docs/card.html        결선 카드와 동작 시뮬레이터 (브라우저로 연다)
 docs/card-sim.png     시뮬레이터 화면
+docs/photo-*.jpg      시제품 사진 (설치 모습, 동작 장면, 브레드보드 단계)
 ```
 
 ## 한계
