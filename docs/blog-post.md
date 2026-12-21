@@ -14,10 +14,15 @@
 
 *브라우저에서 단말기를 72°로 기울인 화면. 1초 뒤 전복으로 판정되어 NeoPixel 14개가 빨갛게 켜지고 부저가 울린다. [결선·동작 카드](card.html)를 내려받아 열면 같은 순서로 기울이고 눌러 볼 수 있다.*
 
-만드는 과정과 시제품이 작동하는 모습은 각각 영상으로 담았다.
+만드는 과정과 시제품이 작동하는 모습은 각각 영상으로 담았고, 작동 장면과 브레드보드 시험을 1분으로 엮은 요약 영상도 있다.
 
+- 요약 영상: <https://youtu.be/5TRJGkoTCkE> (1분)
 - 작동 영상: <https://youtu.be/-nW2Quo8z0o> (1분 34초)
 - 개발 영상: <https://youtu.be/sdBwM7w_iKw> (3분 42초)
+
+[![휠체어 전도 경보 단말기 1분 요약 영상 재생](https://i.ytimg.com/vi/5TRJGkoTCkE/maxresdefault.jpg)](https://youtu.be/5TRJGkoTCkE)
+
+*전원 켜기부터 SOS, 영점 보정, 전복 경보, 야간등까지를 1분에 담은 [요약 영상](https://youtu.be/5TRJGkoTCkE). 버튼을 10초 누르는 장면만 2.6배로 빠르게 돌렸다. 그림을 누르면 유튜브로 이동한다.*
 
 ## 구성
 
@@ -160,4 +165,4 @@ tilt  = acos(gEst · gRef)                영점 때의 방향과 지금 방향 
 
 배선표와 설치 절차는 [펌웨어 설명](../wheelchair_fw/README.md)에, 스케치는 [wheelchair_fw](../wheelchair_fw/wheelchair_fw.ino)에 있다. 센서만 먼저 확인하려면 [mpu6050_test](../mpu6050_test/mpu6050_test.ino)를 올린다. 실물이 없어도 [결선·동작 카드](card.html)를 내려받아 브라우저에서 열면 기울기, 버튼, 조도를 바꿔 가며 같은 순서를 볼 수 있다.
 
-만드는 과정은 [개발 영상](https://youtu.be/sdBwM7w_iKw)(3분 42초)에, 완성한 시제품이 동작하는 모습은 [작동 영상](https://youtu.be/-nW2Quo8z0o)(1분 34초)에 있다.
+만드는 과정은 [개발 영상](https://youtu.be/sdBwM7w_iKw)(3분 42초)에, 완성한 시제품이 동작하는 모습은 [작동 영상](https://youtu.be/-nW2Quo8z0o)(1분 34초)에 있다. 짧게 보려면 [요약 영상](https://youtu.be/5TRJGkoTCkE)(1분)이 있다.

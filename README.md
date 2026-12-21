@@ -4,7 +4,7 @@ Arduino Nano와 MPU6050으로 만든 휠체어 부착형 전도 경보 단말기
 
 [제작 기록](docs/blog-post.md) · [결선·동작 카드](docs/card.html) (HTML 파일을 내려받아 브라우저에서 실행) · [펌웨어 설명](wheelchair_fw/README.md)
 
-[작동 영상](https://youtu.be/-nW2Quo8z0o) (1분 34초) · [개발 영상](https://youtu.be/sdBwM7w_iKw) (3분 42초)
+[1분 요약 영상](https://youtu.be/5TRJGkoTCkE) · [작동 영상](https://youtu.be/-nW2Quo8z0o) (1분 34초) · [개발 영상](https://youtu.be/sdBwM7w_iKw) (3분 42초)
 
 ![휠체어 프레임에 붙인 전도 경보 단말기. 야간등이 흰색으로 켜져 있다](docs/photo-installed.jpg)
 
